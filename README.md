@@ -40,6 +40,9 @@ Notebooks for **MAT3300 Mathematical Modeling** (Fall 2026, redesigned course). 
 - **Week 11 — Machine learning III: convolutional neural networks** — [w11_cnn.ipynb](w11_cnn.ipynb): computer vision on FashionMNIST following chapter 03 of [Learn PyTorch for Deep Learning](https://www.learnpytorch.io/) (baseline, non-linear model, TinyVGG CNN, confusion matrix, saving the model), then a convolution by hand, learned filters, data augmentation, rare classes and pretrained networks.
   [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liwt31/MathModel/blob/2026/w11_cnn.ipynb)
   [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/liwt31/MathModel/2026?filepath=w11_cnn.ipynb)
+- **Week 12 — Decisions with several criteria, and game theory** — [w12_decisions_games.ipynb](w12_decisions_games.ipynb): decision matrices, min–max normalization and weighted sums, AHP (eigenvector, consistency ratio, several levels), entropy weights, TOPSIS and weight sensitivity, Pareto fronts and a genetic algorithm, three earlier course teams revisited, then total-conflict and partial-conflict game theory (chapter 10 of the textbook).
+  [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/liwt31/MathModel/blob/2026/w12_decisions_games.ipynb)
+  [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/liwt31/MathModel/2026?filepath=w12_decisions_games.ipynb)
 
 ## How to run
 
